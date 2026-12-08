@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paw Paradise | Premium Pet Shop</title>
+<meta name="description" content="Discover pets, premium pet food, grooming products and pet care essentials at Paw Paradise.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans',sans-serif;color:#252b25;background:#fffdf9}
+html{scroll-behavior:smooth}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#fff;position:sticky;top:0;z-index:100;box-shadow:0 3px 15px #00000008}
+.logo{font-family:'Playfair Display',serif;font-size:27px;font-weight:bold;color:#315d42}
+.logo span{color:#d99b54}
+nav{display:flex;gap:27px}
+nav a{text-decoration:none;color:#333;font-size:14px;font-weight:600}
+nav a:hover{color:#d18b43}
+.btn{background:#315d42;color:white;padding:13px 23px;border-radius:5px;text-decoration:none;font-weight:600;display:inline-block}
+.btn:hover{background:#244832}
+.hero{min-height:590px;background:linear-gradient(90deg,#142b20e8,#142b2060),url('https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;padding:80px 9%;color:white}
+.hero-content{max-width:620px}
+.tag{letter-spacing:3px;text-transform:uppercase;font-size:12px;color:#e8bd83;font-weight:bold}
+.hero h1{font-family:'Playfair Display',serif;font-size:65px;line-height:1.15;margin:20px 0}
+.hero p{font-size:17px;line-height:1.8;color:#eee;margin-bottom:30px}
+section{padding:85px 8%}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title small{color:#c58b4d;text-transform:uppercase;letter-spacing:3px;font-weight:bold}
+.section-title h2{font-family:'Playfair Display',serif;font-size:39px;margin-top:12px}
+.section-title p{color:#777;margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 5px 25px #0000000b;transition:.3s}
+.card:hover{transform:translateY(-7px);box-shadow:0 12px 30px #00000016}
+.card img{width:100%;height:245px;object-fit:cover}
+.card-content{padding:22px}
+.card h3{font-size:20px;margin-bottom:9px}
+.card p{font-size:14px;color:#777;line-height:1.7;margin-bottom:16px}
+.price{font-size:19px;font-weight:bold;color:#315d42;margin-bottom:17px}
+.card .btn{padding:10px 17px;font-size:13px}
+.categories{background:#f5f5ed}
+.category-card{text-align:center;background:white;padding:30px 15px;border-radius:12px}
+.category-card img{width:125px;height:125px;object-fit:cover;border-radius:50%;margin-bottom:17px}
+.category-card h3{font-family:'Playfair Display',serif;font-size:22px}
+.care{background:#315d42;color:white}
+.care .section-title h2{color:white}
+.care .section-title p{color:#d6e1d8}
+.care-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.care-item{padding:30px;background:#ffffff12;border:1px solid #ffffff25;border-radius:10px}
+.care-item .emoji{font-size:35px}
+.care-item h3{margin:15px 0 10px}
+.care-item p{font-size:14px;line-height:1.8;color:#dce8df}
+.contact{text-align:center;background:#f5f5ed}
+.contact h2{font-family:'Playfair Display',serif;font-size:38px;margin-bottom:15px}
+.contact p{color:#777;margin-bottom:25px}
+footer{background:#1e3025;color:white;text-align:center;padding:30px}
+footer p{font-size:13px;color:#c7d0c9;margin-top:8px}
+.whatsapp{position:fixed;bottom:22px;right:22px;background:#20ba62;color:white;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold;z-index:200;box-shadow:0 5px 20px #0003}
+@media(max-width:850px){
+nav{gap:12px}
+nav a{font-size:12px}
+.hero h1{font-size:48px}
+.grid,.care-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+header{height:auto;padding:18px 5%;flex-wrap:wrap;gap:15px}
+.logo{font-size:23px}
+nav{width:100%;justify-content:center;flex-wrap:wrap;gap:14px}
+header>.btn{display:none}
+.hero{min-height:510px;padding:60px 7%}
+.hero h1{font-size:43px}
+section{padding:65px 6%}
+.section-title h2{font-size:31px}
+.grid,.care-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Paw <span>Paradise</span> 🐾</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#pets">Pets</a>
+<a href="#products">Products</a>
+<a href="#care">Pet Care</a>
+<a href="#contact">Contact</a>
+</nav>
+<a class="btn" href="#contact">Get in Touch</a>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="tag">Welcome to Paw Paradise</div>
+<h1>Where Every Pet Finds a Loving Home.</h1>
+<p>Discover adorable companions, premium pet essentials and everything you need to give your furry friends a happier, healthier life.</p>
+<a href="#pets" class="btn">Explore Our Pets →</a>
+</div>
+</div>
+
+<section id="categories" class="categories">
+<div class="section-title">
+<small>Explore Our World</small>
+<h2>Shop By Category</h2>
+<p>Everything your beloved companions need, all in one place.</p>
+</div>
+<div class="grid">
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=500" alt="Dog">
+<h3>Dogs</h3>
+</div>
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=500" alt="Cat">
+<h3>Cats</h3>
+</div>
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1444464666168-49d633b86797?w=500" alt="Bird">
+<h3>Birds</h3>
+</div>
+</div>
+</section>
+
+<section id="pets">
+<div class="section-title">
+<small>Meet Your New Friend</small>
+<h2>Pets Available</h2>
+<p>Find a loving companion to make your home happier.</p>
+</div>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=700" alt="Golden dog">
+<div class="card-content">
+<h3>Golden Retriever</h3>
+<p>Friendly, playful and affectionate companion.</p>
+<div class="price">Enquire for Price</div>
+<a class="btn" href="https://wa.me/919363289822?text=Hello%2C%20I%20am%20interested%20in%20the%20Golden%20Retriever.">Enquire Now</a>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=700" alt="Cat">
+<div class="card-content">
+<h3>Persian Cat</h3>
+<p>Beautiful, gentle and calm feline companion.</p>
+<div class="price">Enquire for Price</div>
+<a class="btn" href="https://wa.me/919363289822?text=Hello%2C%20I%20am%20interested%20in%20the%20Persian%20Cat.">Enquire Now</a>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549608276-5786777e6587?w=700" alt="Parrot">
+<div class="card-content">
+<h3>Pet Birds</h3>
+<p>Colorful feathered friends full of personality.</p>
+<div class="price">Enquire for Price</div>
+<a class="btn" href="https://wa.me/919363289822?text=Hello%2C%20I%20am%20interested%20in%20your%20pet%20birds.">Enquire Now</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="products" class="categories">
+<div class="section-title">
+<small>Premium Pet Essentials</small>
+<h2>Care Products & Accessories</h2>
+<p>Quality essentials to keep your pets happy, healthy and comfortable.</p>
+</div>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=700" alt="Pet food">
+<div class="card-content">
+<h3>Premium Pet Food</h3>
+<p>Nutritious food options for your beloved pets.</p>
+<div class="price">View Price on Enquiry</div>
+<a class="btn" href="https://wa.me/919363289822?text=I%20want%20to%20know%20about%20pet%20food.">Order on WhatsApp</a>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=700" alt="Pet toys">
+<div class="card-content">
+<h3>Pet Toys</h3>
+<p>Fun and engaging toys for everyday playtime.</p>
+<div class="price">View Price on Enquiry</div>
+<a class="btn" href="https://wa.me/919363289822?text=I%20want%20to%20know%20about%20pet%20toys.">Order on WhatsApp</a>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=700" alt="Pet grooming">
+<div class="card-content">
+<h3>Grooming Essentials</h3>
+<p>Shampoos, brushes and grooming accessories.</p>
+<div class="price">View Price on Enquiry</div>
+<a class="btn" href="https://wa.me/919363289822?text=I%20want%20to%20know%20about%20grooming%20products.">Order on WhatsApp</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="care" class="care">
+<div class="section-title">
+<small>Love Them Better</small>
+<h2>Basic Pet Care Guide</h2>
+<p>Small daily habits make a big difference in your pet's life.</p>
+</div>
+<div class="care-grid">
+<div class="care-item">
+<div class="emoji">🥗</div>
+<h3>Healthy Nutrition</h3>
+<p>Provide age-appropriate, balanced food and clean drinking water every day.</p>
+</div>
+<div class="care-item">
+<div class="emoji">🛁</div>
+<h3>Grooming & Hygiene</h3>
+<p>Brush regularly, maintain cleanliness and use suitable pet grooming products.</p>
+</div>
+<div class="care-item">
+<div class="emoji">❤️</div>
+<h3>Health & Exercise</h3>
+<p>Give daily activity, affection and routine veterinary check-ups and vaccinations.</p>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Give Your Pet the Best Life</h2>
+<p>Looking for a new companion or quality pet products? Talk to us today!</p>
+<a class="btn" href="https://wa.me/919363289822?text=Hello%20Paw%20Paradise%2C%20I%20would%20like%20to%20know%20more.">Chat With Us on WhatsApp</a>
+</section>
+</main>
+
+<footer>
+<div class="logo" style="color:white">Paw <span>Paradise</span> 🐾</div>
+<p>Every Paw Deserves Love.</p>
+<p>© 2026 Paw Paradise. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919363289822?text=Hello%20Paw%20Paradise">WhatsApp</a>
+
+</body>
+</html>
